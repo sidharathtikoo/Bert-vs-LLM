@@ -1,0 +1,124 @@
+{
+    "domain": "e-commerce",
+    "version": "1.0",
+    "description": "Intent and Entity schema for E-commerce conversational AI",
+    
+    "intents": {
+        "search_product": {
+            "description": "User wants to search or browse for products",
+            "examples": ["Show me red shoes", "Find laptops under $500"]
+        },
+        "track_order": {
+            "description": "User wants to check order status or delivery",
+            "examples": ["Where is my order?", "Track order #12345"]
+        },
+        "cancel_order": {
+            "description": "User wants to cancel an existing order",
+            "examples": ["Cancel my order", "I want to cancel order #789"]
+        },
+        "return_request": {
+            "description": "User wants to return or exchange a product",
+            "examples": ["I want to return this item", "How do I return my purchase?"]
+        },
+        "payment_issue": {
+            "description": "User has payment-related problems or queries",
+            "examples": ["My card was charged twice", "Payment failed"]
+        },
+        "apply_coupon": {
+            "description": "User wants to apply discount or promo code",
+            "examples": ["Use code SAVE20", "Apply my coupon"]
+        },
+        "check_availability": {
+            "description": "User wants to check if product is in stock",
+            "examples": ["Is this available?", "Do you have this in size 10?"]
+        },
+        "shipping_info": {
+            "description": "User asks about shipping options, costs, or timing",
+            "examples": ["How much is shipping?", "When will it arrive?"]
+        }
+    },
+    
+    "entities": {
+        "PRODUCT_NAME": {
+            "description": "Name or type of product",
+            "examples": ["laptop", "Nike Air Max", "iPhone 15"]
+        },
+        "ORDER_ID": {
+            "description": "Order identifier or tracking number",
+            "examples": ["#12345", "ORD-789", "order 456"]
+        },
+        "PRICE": {
+            "description": "Price amount or range",
+            "examples": ["$100", "under 50 dollars", "between $20 and $50"]
+        },
+        "COLOR": {
+            "description": "Color attribute of product",
+            "examples": ["red", "blue", "black"]
+        },
+        "SIZE": {
+            "description": "Size attribute of product",
+            "examples": ["large", "42", "XL", "size 10"]
+        },
+        "BRAND": {
+            "description": "Brand or manufacturer name",
+            "examples": ["Nike", "Apple", "Samsung"]
+        },
+        "DATE": {
+            "description": "Date or time reference",
+            "examples": ["yesterday", "last week", "March 15"]
+        },
+        "QUANTITY": {
+            "description": "Number of items",
+            "examples": ["two", "3 pieces", "a dozen"]
+        },
+        "PAYMENT_METHOD": {
+            "description": "Payment type or method",
+            "examples": ["credit card", "PayPal", "debit card"]
+        },
+        "COUPON_CODE": {
+            "description": "Discount or promotional code",
+            "examples": ["SAVE20", "SUMMER2024", "FIRSTORDER"]
+        },
+        "LOCATION": {
+            "description": "Address, city, or delivery location",
+            "examples": ["New York", "home address", "123 Main St"]
+        },
+        "TIME_PERIOD": {
+            "description": "Duration or time span",
+            "examples": ["2 days", "next week", "within 24 hours"]
+        }
+    },
+    
+    "bio_tagging_scheme": {
+        "B-": "Beginning of an entity",
+        "I-": "Inside/continuation of an entity",
+        "O": "Outside any entity (not part of any entity)"
+    },
+    
+    "annotation_guidelines": {
+        "rules": [
+            "Each entity span should be tagged with B- at the start and I- for continuation",
+            "Overlapping entities are not allowed",
+            "Multi-word entities should maintain B-I-I... pattern",
+            "When in doubt, prefer the more specific entity type",
+            "Articles and prepositions are typically O unless part of a proper noun"
+        ],
+        "boundary_cases": [
+            {
+                "text": "red Nike shoes",
+                "tagging": "B-COLOR B-BRAND B-PRODUCT_NAME",
+                "explanation": "Each is a separate single-word entity"
+            },
+            {
+                "text": "iPhone 15 Pro Max",
+                "tagging": "B-PRODUCT_NAME I-PRODUCT_NAME I-PRODUCT_NAME I-PRODUCT_NAME",
+                "explanation": "Multi-word product name is one entity"
+            },
+            {
+                "text": "order number 12345",
+                "tagging": "O O B-ORDER_ID",
+                "explanation": "Only the actual ID is tagged, not 'order number'"
+            }
+        ]
+    }
+}

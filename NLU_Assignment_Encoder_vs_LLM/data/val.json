@@ -1,0 +1,1304 @@
+[
+  {
+    "text": "search mint green bedding set",
+    "intent": "search_product",
+    "tokens": [
+      "search",
+      "mint",
+      "green",
+      "bedding",
+      "set"
+    ],
+    "bio_tags": [
+      "O",
+      "B-COLOR",
+      "I-COLOR",
+      "B-PRODUCT_NAME",
+      "I-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "find 12 pack of batteries",
+    "intent": "search_product",
+    "tokens": [
+      "find",
+      "12",
+      "pack",
+      "of",
+      "batteries"
+    ],
+    "bio_tags": [
+      "O",
+      "B-QUANTITY",
+      "I-QUANTITY",
+      "O",
+      "B-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "Find me five pairs of Nike socks",
+    "intent": "search_product",
+    "tokens": [
+      "Find",
+      "me",
+      "five",
+      "pairs",
+      "of",
+      "Nike",
+      "socks"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-QUANTITY",
+      "I-QUANTITY",
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "Find Reebok running shoes",
+    "intent": "search_product",
+    "tokens": [
+      "Find",
+      "Reebok",
+      "running",
+      "shoes"
+    ],
+    "bio_tags": [
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME",
+      "I-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "cancel my two shirts order",
+    "intent": "cancel_order",
+    "tokens": [
+      "cancel",
+      "my",
+      "two",
+      "shirts",
+      "order"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-QUANTITY",
+      "B-PRODUCT_NAME",
+      "O"
+    ]
+  },
+  {
+    "text": "When will wireless earbuds restock",
+    "intent": "check_availability",
+    "tokens": [
+      "When",
+      "will",
+      "wireless",
+      "earbuds",
+      "restock"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-PRODUCT_NAME",
+      "I-PRODUCT_NAME",
+      "O"
+    ]
+  },
+  {
+    "text": "I need to cancel my Nike shoes order",
+    "intent": "cancel_order",
+    "tokens": [
+      "I",
+      "need",
+      "to",
+      "cancel",
+      "my",
+      "Nike",
+      "shoes",
+      "order"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME",
+      "O"
+    ]
+  },
+  {
+    "text": "Is Sony TV available in Boston",
+    "intent": "check_availability",
+    "tokens": [
+      "Is",
+      "Sony",
+      "TV",
+      "available",
+      "in",
+      "Boston"
+    ],
+    "bio_tags": [
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME",
+      "O",
+      "O",
+      "B-LOCATION"
+    ]
+  },
+  {
+    "text": "Check stock of Bose speakers",
+    "intent": "check_availability",
+    "tokens": [
+      "Check",
+      "stock",
+      "of",
+      "Bose",
+      "speakers"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "I changed my mind cancel order 998877",
+    "intent": "cancel_order",
+    "tokens": [
+      "I",
+      "changed",
+      "my",
+      "mind",
+      "cancel",
+      "order",
+      "998877"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ORDER_ID"
+    ]
+  },
+  {
+    "text": "return my three sweaters",
+    "intent": "return_request",
+    "tokens": [
+      "return",
+      "my",
+      "three",
+      "sweaters"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-QUANTITY",
+      "B-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "Venmo payment didn't work",
+    "intent": "payment_issue",
+    "tokens": [
+      "Venmo",
+      "payment",
+      "didn't",
+      "work"
+    ],
+    "bio_tags": [
+      "B-PAYMENT_METHOD",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "where is delivery for Denver",
+    "intent": "track_order",
+    "tokens": [
+      "where",
+      "is",
+      "delivery",
+      "for",
+      "Denver"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION"
+    ]
+  },
+  {
+    "text": "estimated arrival for order #55544",
+    "intent": "track_order",
+    "tokens": [
+      "estimated",
+      "arrival",
+      "for",
+      "order",
+      "#55544"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ORDER_ID"
+    ]
+  },
+  {
+    "text": "Is red coat available in XL",
+    "intent": "check_availability",
+    "tokens": [
+      "Is",
+      "red",
+      "coat",
+      "available",
+      "in",
+      "XL"
+    ],
+    "bio_tags": [
+      "O",
+      "B-COLOR",
+      "B-PRODUCT_NAME",
+      "O",
+      "O",
+      "B-SIZE"
+    ]
+  },
+  {
+    "text": "send back the white sofa",
+    "intent": "return_request",
+    "tokens": [
+      "send",
+      "back",
+      "the",
+      "white",
+      "sofa"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-COLOR",
+      "B-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "Apply WIN10 to four items",
+    "intent": "apply_coupon",
+    "tokens": [
+      "Apply",
+      "WIN10",
+      "to",
+      "four",
+      "items"
+    ],
+    "bio_tags": [
+      "O",
+      "B-COUPON_CODE",
+      "O",
+      "B-QUANTITY",
+      "O"
+    ]
+  },
+  {
+    "text": "Search for yoga mat",
+    "intent": "search_product",
+    "tokens": [
+      "Search",
+      "for",
+      "yoga",
+      "mat"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-PRODUCT_NAME",
+      "I-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "search for Philips electric shaver",
+    "intent": "search_product",
+    "tokens": [
+      "search",
+      "for",
+      "Philips",
+      "electric",
+      "shaver"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME",
+      "I-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "Has my order been shipped yet",
+    "intent": "track_order",
+    "tokens": [
+      "Has",
+      "my",
+      "order",
+      "been",
+      "shipped",
+      "yet"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Show me tracking details for #7777",
+    "intent": "track_order",
+    "tokens": [
+      "Show",
+      "me",
+      "tracking",
+      "details",
+      "for",
+      "#7777"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ORDER_ID"
+    ]
+  },
+  {
+    "text": "Delivery time to Seattle",
+    "intent": "shipping_info",
+    "tokens": [
+      "Delivery",
+      "time",
+      "to",
+      "Seattle"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-LOCATION"
+    ]
+  },
+  {
+    "text": "The Sony TV I received is broken",
+    "intent": "return_request",
+    "tokens": [
+      "The",
+      "Sony",
+      "TV",
+      "I",
+      "received",
+      "is",
+      "broken"
+    ],
+    "bio_tags": [
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "delivery to Phoenix expected when",
+    "intent": "track_order",
+    "tokens": [
+      "delivery",
+      "to",
+      "Phoenix",
+      "expected",
+      "when"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "check shipment arriving next week",
+    "intent": "track_order",
+    "tokens": [
+      "check",
+      "shipment",
+      "arriving",
+      "next",
+      "week"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-TIME_PERIOD",
+      "I-TIME_PERIOD"
+    ]
+  },
+  {
+    "text": "find terracotta plant pots",
+    "intent": "search_product",
+    "tokens": [
+      "find",
+      "terracotta",
+      "plant",
+      "pots"
+    ],
+    "bio_tags": [
+      "O",
+      "B-COLOR",
+      "B-PRODUCT_NAME",
+      "I-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "debit card declined order #DEC-111",
+    "intent": "payment_issue",
+    "tokens": [
+      "debit",
+      "card",
+      "declined",
+      "order",
+      "#DEC-111"
+    ],
+    "bio_tags": [
+      "B-PAYMENT_METHOD",
+      "I-PAYMENT_METHOD",
+      "O",
+      "O",
+      "B-ORDER_ID"
+    ]
+  },
+  {
+    "text": "search twenty LED bulbs",
+    "intent": "search_product",
+    "tokens": [
+      "search",
+      "twenty",
+      "LED",
+      "bulbs"
+    ],
+    "bio_tags": [
+      "O",
+      "B-QUANTITY",
+      "B-PRODUCT_NAME",
+      "I-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "How much shipping for $200 order",
+    "intent": "shipping_info",
+    "tokens": [
+      "How",
+      "much",
+      "shipping",
+      "for",
+      "$200",
+      "order"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PRICE",
+      "O"
+    ]
+  },
+  {
+    "text": "I changed my mind about the camera",
+    "intent": "cancel_order",
+    "tokens": [
+      "I",
+      "changed",
+      "my",
+      "mind",
+      "about",
+      "the",
+      "camera"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "Search for Canon camera under $500",
+    "intent": "search_product",
+    "tokens": [
+      "Search",
+      "for",
+      "Canon",
+      "camera",
+      "under",
+      "$500"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME",
+      "O",
+      "B-PRICE"
+    ]
+  },
+  {
+    "text": "Delivery cost for Apple MacBook",
+    "intent": "shipping_info",
+    "tokens": [
+      "Delivery",
+      "cost",
+      "for",
+      "Apple",
+      "MacBook"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "Check availability in New York",
+    "intent": "check_availability",
+    "tokens": [
+      "Check",
+      "availability",
+      "in",
+      "New",
+      "York"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION"
+    ]
+  },
+  {
+    "text": "return my order from last Monday",
+    "intent": "return_request",
+    "tokens": [
+      "return",
+      "my",
+      "order",
+      "from",
+      "last",
+      "Monday"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE",
+      "I-DATE"
+    ]
+  },
+  {
+    "text": "find Columbia winter jacket XL",
+    "intent": "search_product",
+    "tokens": [
+      "find",
+      "Columbia",
+      "winter",
+      "jacket",
+      "XL"
+    ],
+    "bio_tags": [
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME",
+      "I-PRODUCT_NAME",
+      "B-SIZE"
+    ]
+  },
+  {
+    "text": "I want promo BUNDLE10 for my three items",
+    "intent": "apply_coupon",
+    "tokens": [
+      "I",
+      "want",
+      "promo",
+      "BUNDLE10",
+      "for",
+      "my",
+      "three",
+      "items"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-COUPON_CODE",
+      "O",
+      "O",
+      "B-QUANTITY",
+      "O"
+    ]
+  },
+  {
+    "text": "Apply EARLYBIRD20 discount",
+    "intent": "apply_coupon",
+    "tokens": [
+      "Apply",
+      "EARLYBIRD20",
+      "discount"
+    ],
+    "bio_tags": [
+      "O",
+      "B-COUPON_CODE",
+      "O"
+    ]
+  },
+  {
+    "text": "Klarna payment not going through",
+    "intent": "payment_issue",
+    "tokens": [
+      "Klarna",
+      "payment",
+      "not",
+      "going",
+      "through"
+    ],
+    "bio_tags": [
+      "B-PAYMENT_METHOD",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Is Sony headphones available in black",
+    "intent": "check_availability",
+    "tokens": [
+      "Is",
+      "Sony",
+      "headphones",
+      "available",
+      "in",
+      "black"
+    ],
+    "bio_tags": [
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME",
+      "O",
+      "O",
+      "B-COLOR"
+    ]
+  },
+  {
+    "text": "Use promo FREESHIP on my order",
+    "intent": "apply_coupon",
+    "tokens": [
+      "Use",
+      "promo",
+      "FREESHIP",
+      "on",
+      "my",
+      "order"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-COUPON_CODE",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "find rust orange cardigan",
+    "intent": "search_product",
+    "tokens": [
+      "find",
+      "rust",
+      "orange",
+      "cardigan"
+    ],
+    "bio_tags": [
+      "O",
+      "B-COLOR",
+      "I-COLOR",
+      "B-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "Express delivery to Dallas",
+    "intent": "shipping_info",
+    "tokens": [
+      "Express",
+      "delivery",
+      "to",
+      "Dallas"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-LOCATION"
+    ]
+  },
+  {
+    "text": "exchange XL jacket for size L",
+    "intent": "return_request",
+    "tokens": [
+      "exchange",
+      "XL",
+      "jacket",
+      "for",
+      "size",
+      "L"
+    ],
+    "bio_tags": [
+      "O",
+      "B-SIZE",
+      "B-PRODUCT_NAME",
+      "O",
+      "O",
+      "B-SIZE"
+    ]
+  },
+  {
+    "text": "charged $80 on wrong card",
+    "intent": "payment_issue",
+    "tokens": [
+      "charged",
+      "$80",
+      "on",
+      "wrong",
+      "card"
+    ],
+    "bio_tags": [
+      "O",
+      "B-PRICE",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "show me Oakley sunglasses",
+    "intent": "search_product",
+    "tokens": [
+      "show",
+      "me",
+      "Oakley",
+      "sunglasses"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "Where is my order #12345",
+    "intent": "track_order",
+    "tokens": [
+      "Where",
+      "is",
+      "my",
+      "order",
+      "#12345"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ORDER_ID"
+    ]
+  },
+  {
+    "text": "show me Herschel backpack",
+    "intent": "search_product",
+    "tokens": [
+      "show",
+      "me",
+      "Herschel",
+      "backpack"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "How long does delivery take to New York",
+    "intent": "shipping_info",
+    "tokens": [
+      "How",
+      "long",
+      "does",
+      "delivery",
+      "take",
+      "to",
+      "New",
+      "York"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION"
+    ]
+  },
+  {
+    "text": "When will $200 TV be available",
+    "intent": "check_availability",
+    "tokens": [
+      "When",
+      "will",
+      "$200",
+      "TV",
+      "be",
+      "available"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-PRICE",
+      "B-PRODUCT_NAME",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Return the Nike jacket bought last week",
+    "intent": "return_request",
+    "tokens": [
+      "Return",
+      "the",
+      "Nike",
+      "jacket",
+      "bought",
+      "last",
+      "week"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME",
+      "O",
+      "B-DATE",
+      "I-DATE"
+    ]
+  },
+  {
+    "text": "payment problem order #PAYMENT-123",
+    "intent": "payment_issue",
+    "tokens": [
+      "payment",
+      "problem",
+      "order",
+      "#PAYMENT-123"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-ORDER_ID"
+    ]
+  },
+  {
+    "text": "Use promo code VIP30 for my Nike order",
+    "intent": "apply_coupon",
+    "tokens": [
+      "Use",
+      "promo",
+      "code",
+      "VIP30",
+      "for",
+      "my",
+      "Nike",
+      "order"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-COUPON_CODE",
+      "O",
+      "O",
+      "B-BRAND",
+      "O"
+    ]
+  },
+  {
+    "text": "Shipping for three packages",
+    "intent": "shipping_info",
+    "tokens": [
+      "Shipping",
+      "for",
+      "three",
+      "packages"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-QUANTITY",
+      "O"
+    ]
+  },
+  {
+    "text": "find three packs of socks",
+    "intent": "search_product",
+    "tokens": [
+      "find",
+      "three",
+      "packs",
+      "of",
+      "socks"
+    ],
+    "bio_tags": [
+      "O",
+      "B-QUANTITY",
+      "I-QUANTITY",
+      "O",
+      "B-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "Search for Logitech keyboard",
+    "intent": "search_product",
+    "tokens": [
+      "Search",
+      "for",
+      "Logitech",
+      "keyboard"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "Find me a green Puma t-shirt medium size",
+    "intent": "search_product",
+    "tokens": [
+      "Find",
+      "me",
+      "a",
+      "green",
+      "Puma",
+      "t-shirt",
+      "medium",
+      "size"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-COLOR",
+      "B-BRAND",
+      "B-PRODUCT_NAME",
+      "B-SIZE",
+      "O"
+    ]
+  },
+  {
+    "text": "I need return label for HP laptop",
+    "intent": "return_request",
+    "tokens": [
+      "I",
+      "need",
+      "return",
+      "label",
+      "for",
+      "HP",
+      "laptop"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "show Wayfair area rug 5x7",
+    "intent": "search_product",
+    "tokens": [
+      "show",
+      "Wayfair",
+      "area",
+      "rug",
+      "5x7"
+    ],
+    "bio_tags": [
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME",
+      "I-PRODUCT_NAME",
+      "B-SIZE"
+    ]
+  },
+  {
+    "text": "Cancellation request for order 2024-XYZ",
+    "intent": "cancel_order",
+    "tokens": [
+      "Cancellation",
+      "request",
+      "for",
+      "order",
+      "2024-XYZ"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ORDER_ID"
+    ]
+  },
+  {
+    "text": "Can I get next day delivery",
+    "intent": "shipping_info",
+    "tokens": [
+      "Can",
+      "I",
+      "get",
+      "next",
+      "day",
+      "delivery"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-TIME_PERIOD",
+      "I-TIME_PERIOD",
+      "O"
+    ]
+  },
+  {
+    "text": "Looking for Versace cologne",
+    "intent": "search_product",
+    "tokens": [
+      "Looking",
+      "for",
+      "Versace",
+      "cologne"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME"
+    ]
+  },
+  {
+    "text": "My visa card is not working",
+    "intent": "payment_issue",
+    "tokens": [
+      "My",
+      "visa",
+      "card",
+      "is",
+      "not",
+      "working"
+    ],
+    "bio_tags": [
+      "O",
+      "B-PAYMENT_METHOD",
+      "I-PAYMENT_METHOD",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "track Apple Watch order",
+    "intent": "track_order",
+    "tokens": [
+      "track",
+      "Apple",
+      "Watch",
+      "order"
+    ],
+    "bio_tags": [
+      "O",
+      "B-BRAND",
+      "B-PRODUCT_NAME",
+      "O"
+    ]
+  },
+  {
+    "text": "need to cancel order CANCEL-123",
+    "intent": "cancel_order",
+    "tokens": [
+      "need",
+      "to",
+      "cancel",
+      "order",
+      "CANCEL-123"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ORDER_ID"
+    ]
+  },
+  {
+    "text": "cancel my $200 order",
+    "intent": "cancel_order",
+    "tokens": [
+      "cancel",
+      "my",
+      "$200",
+      "order"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-PRICE",
+      "O"
+    ]
+  },
+  {
+    "text": "payment issue 10 days ago",
+    "intent": "payment_issue",
+    "tokens": [
+      "payment",
+      "issue",
+      "10",
+      "days",
+      "ago"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-TIME_PERIOD",
+      "I-TIME_PERIOD",
+      "I-TIME_PERIOD"
+    ]
+  },
+  {
+    "text": "cancel my four books order",
+    "intent": "cancel_order",
+    "tokens": [
+      "cancel",
+      "my",
+      "four",
+      "books",
+      "order"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-QUANTITY",
+      "B-PRODUCT_NAME",
+      "O"
+    ]
+  },
+  {
+    "text": "Discount code MEGA30 please",
+    "intent": "apply_coupon",
+    "tokens": [
+      "Discount",
+      "code",
+      "MEGA30",
+      "please"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-COUPON_CODE",
+      "O"
+    ]
+  },
+  {
+    "text": "I got code REWARD50 from email",
+    "intent": "apply_coupon",
+    "tokens": [
+      "I",
+      "got",
+      "code",
+      "REWARD50",
+      "from",
+      "email"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-COUPON_CODE",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Promo SUMMER10 for $80 order",
+    "intent": "apply_coupon",
+    "tokens": [
+      "Promo",
+      "SUMMER10",
+      "for",
+      "$80",
+      "order"
+    ],
+    "bio_tags": [
+      "O",
+      "B-COUPON_CODE",
+      "O",
+      "B-PRICE",
+      "O"
+    ]
+  }
+]
